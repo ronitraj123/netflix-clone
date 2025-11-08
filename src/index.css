@@ -1,0 +1,263 @@
+body {
+  margin: 0;
+  background-color: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 80vw;
+  margin: auto;
+  padding: 20px 0;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  width: 140px;
+}
+
+.nav-buttons .btn {
+  margin-left: 10px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  z-index: 5;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hero input {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: rgba(23, 23, 23, 0.7);
+  border: 1px solid gray;
+  color: white;
+}
+
+/* Buttons */
+.btn {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+/* Base button styling */
+.btn {
+  padding: 6px 14px;
+  font-weight: 400;
+  color: white;
+  background-color: rgba(248, 243, 243, 0.021);
+  border-radius: 4px;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Red Buttons */
+.btn-red,
+.btn-red-sm {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effects */
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.03);
+}
+
+.btn-red:hover,
+.btn-red-sm:hover {
+  background-color: #f40612;
+  
+  transform: scale(1.05);
+}
+
+/* Small red button (Sign In) */
+.btn-red-sm {
+  font-size: 14px;
+  padding: 6px 16px;
+}
+
+/* Input field hover & focus */
+.hero input {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 4px;
+  background-color: rgba(23, 23, 23, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero input:focus {
+  outline: none;
+  border-color: #e50914;
+  background-color: rgba(23, 23, 23, 0.9);
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
+}
+
+.btn-red {
+  background-color: red;
+  border: none;
+}
+
+.btn-red-sm {
+  background-color: red;
+  border: none;
+}
+
+/* Sections */
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 10%;
+}
+
+.section.reverse {
+  flex-direction: row-reverse;
+}
+
+.section .media {
+  position: relative; /* make media the positioning context for the video */
+  width: 400px;
+  flex: 0 0 400px;
+}
+
+.section .media img {
+  width: 100%;
+  display: block;
+  position: relative;
+  z-index: 10; /* keep the TV frame above the video */
+}
+
+.section .media video {
+  position: absolute;
+  /* these offsets are tuned so the video sits inside the TV "screen" area of the image */
+  top: 9%;
+  left: 12%;
+  width: 76%;
+  height: 76%;
+  object-fit: cover;
+  z-index: 5; /* below the frame but above background */
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.text p {
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+.divider {
+  height: 7px;
+  background: #222;
+  width: 100%;
+}
+
+/* FAQ */
+.faq {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.faq-item {
+  background: #2d2d2d;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 800px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.faq-item:hover {
+  background: #414141;
+}
+
+.faq-answer {
+  text-align: left;
+  margin-top: 10px;
+  color: #ddd;
+}
+
+/* Footer */
+footer {
+  padding: 50px 10%;
+  text-align: left;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+footer a {
+  color: #999;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+  margin: 8px 0;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards 0.5s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

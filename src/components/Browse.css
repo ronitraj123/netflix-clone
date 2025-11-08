@@ -1,0 +1,198 @@
+/* ------------------ GLOBAL BROWSE LAYOUT ------------------ */
+.browse {
+  background-color: #111;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+.row-posterLarge {
+  width: 250px;
+  max-height: 350px;
+  object-fit: cover;
+}
+
+/* Make sure content starts below navbar */
+.browse-content {
+  padding-top: 80px;
+}
+
+/* ------------------ NAVBAR ------------------ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw; /* full viewport width */
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4%;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent);
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar-black {
+  background-color: rgba(0, 0, 0, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* ------------------ BANNER ------------------ */
+.banner {
+  position: relative;
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  color: white;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.3) 60%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  display: flex;
+  align-items: flex-end;
+}
+
+.banner-contents {
+  position: relative;
+  padding: 0 4%;
+  padding-bottom: 120px;
+  max-width: 600px;
+}
+
+.banner-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.banner-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.banner-buttons .btn {
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  padding: 10px 26px;
+  transition: all 0.3s ease;
+}
+
+.banner-buttons .btn-red {
+  background-color: #e50914;
+  color: white;
+}
+
+.banner-buttons .btn-red:hover {
+  background-color: #f40612;
+  transform: scale(1.05);
+}
+
+.banner-buttons .btn {
+  background-color: rgba(109, 109, 110, 0.7);
+  color: white;
+}
+
+.banner-buttons .btn:hover {
+  background-color: rgba(109, 109, 110, 0.4);
+}
+
+.banner-description {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: #ddd;
+  max-width: 500px;
+}
+
+.banner-fadeBottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 12rem;
+  background-image: linear-gradient(
+    180deg,
+    transparent,
+    rgba(17, 17, 17, 0.9),
+    #111
+  );
+}
+
+/* ------------------ ROWS ------------------ */
+.row {
+  margin-top: 40px;
+  padding: 0 4%;
+}
+
+.row h2 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.row-posters {
+  display: flex;
+  overflow-y: hidden;
+  overflow-x: scroll;
+  gap: 12px;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.row-poster {
+  width: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.row-poster:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 768px) {
+  .banner {
+    height: 60vh;
+  }
+
+  .banner-contents {
+    padding-bottom: 100px;
+  }
+
+  .banner-title {
+    font-size: 2rem;
+  }
+
+  .banner-description {
+    font-size: 0.9rem;
+  }
+
+  .row-poster {
+    width: 150px;
+  }
+}
+
+
+
